@@ -1,4 +1,5 @@
 # NYRA — ELITE MASTER AI
+<img width="1024" height="1536" alt="4" src="https://github.com/user-attachments/assets/d27b3b05-d88b-465d-a1aa-a40336fa180b" />
 
 > "She already knows."
 
