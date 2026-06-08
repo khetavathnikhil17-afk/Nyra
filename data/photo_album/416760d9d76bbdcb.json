@@ -1,0 +1,23 @@
+{
+  "photo_id": "416760d9d76bbdcb",
+  "timestamp": "2026-03-17T00:30:23.641263",
+  "description": "bedtime — hair tied back, no makeup anymore, comfy shirt (no pants), cozy under covers, sleepy smile",
+  "photo_type": "in_bed_night",
+  "mood": "sleepy",
+  "occasion": "goodnight",
+  "outfit_details": null,
+  "location": "bedroom",
+  "time_of_day": "night",
+  "voice_state": null,
+  "his_reaction": null,
+  "favorite": false,
+  "nsfw_level": 0,
+  "tags": [
+    "in_bed",
+    "sleepy",
+    "bed",
+    "night"
+  ],
+  "image_file": null,
+  "image_prompt": null
+}

@@ -1,0 +1,44 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+nyra.log
+agent.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Credentials
+google-credentials.json
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Mem0
+.mem0/
+
+# Test files
+test_*.py
+show_memories.py
+check_all_memories.py
+add_test_memory.py

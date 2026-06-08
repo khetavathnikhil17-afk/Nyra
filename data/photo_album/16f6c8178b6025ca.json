@@ -1,0 +1,21 @@
+{
+  "photo_id": "16f6c8178b6025ca",
+  "timestamp": "2026-03-17T00:47:43.872644",
+  "description": "mirror selfie — hair up in a messy bun, wearing a cozy oversized hoodie, natural smile, soft morning light",
+  "photo_type": "mirror_selfie_casual",
+  "mood": "soft",
+  "occasion": "good_morning",
+  "outfit_details": null,
+  "location": "bathroom",
+  "time_of_day": "night",
+  "voice_state": null,
+  "his_reaction": null,
+  "favorite": false,
+  "nsfw_level": 0,
+  "tags": [
+    "selfie",
+    "mirror"
+  ],
+  "image_file": null,
+  "image_prompt": null
+}

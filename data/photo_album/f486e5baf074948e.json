@@ -1,0 +1,22 @@
+{
+  "photo_id": "f486e5baf074948e",
+  "timestamp": "2026-03-17T00:30:23.644836",
+  "description": "post-workout — sports bra, leggings, hair up, sweaty but feeling good",
+  "photo_type": "gym_post_workout",
+  "mood": "energized",
+  "occasion": null,
+  "outfit_details": null,
+  "location": "gym",
+  "time_of_day": "night",
+  "voice_state": null,
+  "his_reaction": null,
+  "favorite": false,
+  "nsfw_level": 0,
+  "tags": [
+    "gym",
+    "fitness",
+    "workout"
+  ],
+  "image_file": null,
+  "image_prompt": null
+}

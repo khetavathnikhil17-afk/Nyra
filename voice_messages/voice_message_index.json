@@ -1,0 +1,34 @@
+{
+  "user_name": "Nikhil",
+  "last_updated": "2026-03-17T00:15:24.527675",
+  "message_ids": [
+    "067bcdb4c3fdeac7",
+    "557905d88aea2b7c",
+    "c844a8896fe5d391",
+    "6f7900e3f68387d2",
+    "7527831be16a3fc8",
+    "6dc27687ff51d247",
+    "7fbca2adfc40ac36",
+    "9e4bc93f95e28cf2"
+  ],
+  "statistics": {
+    "total_messages": 8,
+    "favorites": 2,
+    "with_audio": 8,
+    "moods": {
+      "soft": 2,
+      "horny": 2,
+      "sad": 2,
+      "excited": 2
+    },
+    "occasions": {
+      "good_morning": 2,
+      "flirty": 2,
+      "vulnerable": 2,
+      "excited_news": 2
+    },
+    "average_emotional_weight": 0.68,
+    "oldest_message": "2026-03-17T00:03:17.519431",
+    "newest_message": "2026-03-17T00:15:23.381433"
+  }
+}

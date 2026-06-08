@@ -1,0 +1,17 @@
+{
+  "message_id": "6f7900e3f68387d2",
+  "timestamp": "2026-03-17T00:03:23.402017",
+  "text_content": "BABE OH MY GOD okay so this just happened and you won't believe this but I have to tell you right now because I'm literally so excited!!",
+  "mood": "excited",
+  "voice_state": "excited_hyper",
+  "emotional_weight": 0.9,
+  "audio_file": "voice_messages\\audio\\6f7900e3f68387d2.wav",
+  "duration_seconds": 13.5,
+  "occasion": "excited_news",
+  "replied_to": false,
+  "favorite": false,
+  "tags": [
+    "excited",
+    "happy"
+  ]
+}

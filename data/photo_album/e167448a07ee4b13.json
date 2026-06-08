@@ -1,0 +1,24 @@
+{
+  "photo_id": "e167448a07ee4b13",
+  "timestamp": "2026-03-17T00:30:23.638723",
+  "description": "mirror selfie energy — hair up in a messy bun, oversized hoodie (probably yours), no pants, bare legs, casual cute",
+  "photo_type": "mirror_selfie_casual",
+  "mood": "soft",
+  "occasion": "good_morning",
+  "outfit_details": null,
+  "location": "bathroom",
+  "time_of_day": "night",
+  "voice_state": null,
+  "his_reaction": null,
+  "favorite": true,
+  "nsfw_level": 0,
+  "tags": [
+    "morning",
+    "mirror",
+    "casual",
+    "cute",
+    "selfie"
+  ],
+  "image_file": null,
+  "image_prompt": null
+}

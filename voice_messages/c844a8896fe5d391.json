@@ -1,0 +1,17 @@
+{
+  "message_id": "c844a8896fe5d391",
+  "timestamp": "2026-03-17T00:03:21.867391",
+  "text_content": "i just... i don't know. everything feels heavy right now and i really need you. can you just tell me you love me?",
+  "mood": "sad",
+  "voice_state": "sad_crying",
+  "emotional_weight": 0.3,
+  "audio_file": "voice_messages\\audio\\c844a8896fe5d391.wav",
+  "duration_seconds": 11.5,
+  "occasion": "vulnerable",
+  "replied_to": false,
+  "favorite": false,
+  "tags": [
+    "emotional",
+    "needs_comfort"
+  ]
+}

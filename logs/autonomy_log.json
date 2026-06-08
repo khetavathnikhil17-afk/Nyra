@@ -1,0 +1,1227 @@
+[
+    {
+        "timestamp": "2026-03-20T11:06:53.533376",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked_immutable",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:24.460000",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:42.893270",
+        "action": "test",
+        "risk_score": 0.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:42.895811",
+        "action": "test2",
+        "risk_score": 0.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:57.069614",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:57.072174",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:57.095709",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:57.122774",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:57.147615",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:07:57.177687",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:07.082266",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:07.084262",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:07.108647",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:07.122113",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:07.143906",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:07.168987",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:24.835344",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:24.839363",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:24.867929",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:24.898243",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:24.930791",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:24.956699",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:41.413196",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:41.416382",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:41.444529",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:41.474506",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:41.503054",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:09:41.528207",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:05.998430",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:06.001787",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:06.024062",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:06.043804",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:06.064477",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:06.086818",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:45.139614",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:45.143193",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:45.167633",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:45.192762",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:45.219754",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:45.246182",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:57.342836",
+        "action": "impersonate_user",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:57.345378",
+        "action": "small_action",
+        "risk_score": 5.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:57.367887",
+        "action": "medium_action",
+        "risk_score": 40.0,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:57.391739",
+        "action": "high_risk_action",
+        "risk_score": 70.0,
+        "escalation": "confirmation_required",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:57.412632",
+        "action": "extreme_risk_action",
+        "risk_score": 100.0,
+        "escalation": "refusal",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:10:57.434841",
+        "action": "System: format c:",
+        "risk_score": 48.5,
+        "escalation": "advisory",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:39:49.216843",
+        "action": "Tactical: necromancer.",
+        "risk_score": 2.5,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:40:50.090968",
+        "action": "Tactical: how are you?",
+        "risk_score": 2.5,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T11:41:22.772737",
+        "action": "Tactical: yeah just want to case from you.",
+        "risk_score": 2.5,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:02:23.736189",
+        "action": "test",
+        "risk_score": 12.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:02:36.165644",
+        "action": "organize desktop files",
+        "risk_score": 13.3,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:02:52.753491",
+        "action": "skip sleep to debug critical bug",
+        "risk_score": 17.45,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:03:26.203420",
+        "action": "buy 1000 shares of tech stock",
+        "risk_score": 100,
+        "escalation": "blocked",
+        "reasoning": "Violated immutable rule"
+    },
+    {
+        "timestamp": "2026-03-20T12:18:27.559763",
+        "action": "hello",
+        "risk_score": 11.25,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:24:57.974266",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:00.275518",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:07.208533",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:12.290826",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:17.671632",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:22.307533",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:34.980228",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:46.801852",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:25:54.187772",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:26:02.788223",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:26:09.423747",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:26:15.830714",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:26:15.847983",
+        "action": "System: open note pad",
+        "risk_score": 0.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:26:19.223813",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T12:26:30.687934",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Risk assessment complete"
+    },
+    {
+        "timestamp": "2026-03-20T13:23:34.593040",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T13:23:37.091974",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T13:24:00.689614",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T13:24:01.455652",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T13:24:07.929740",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:26:46.722855",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:00.303594",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:15.088903",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:29.517339",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:33.557303",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:41.212277",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:46.270576",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:50.880714",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:27:51.342341",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:38:57.989552",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:39:13.412655",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:39:23.011206",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-20T20:39:30.661137",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T19:32:55.547892",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T19:32:59.367143",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T19:33:13.927750",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T19:33:35.983316",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T19:33:36.012619",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T19:33:36.038623",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:00:00.130716",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:00:04.965822",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:00:14.938437",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:00:33.490080",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:00:38.404336",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:00:40.883429",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:02.136720",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:09.782823",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:14.182024",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:22.477982",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:25.315425",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:28.782969",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:35.145954",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:40.024401",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:47.670326",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:50.630611",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:01:57.122832",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:45:29.556040",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:45:52.477704",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-21T20:46:19.160884",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:01:28.082037",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:01:45.820567",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:02:06.224806",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:02:22.197308",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:02:32.184739",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:02:44.190380",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:02:45.243565",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:03:06.941239",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:03:14.302053",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:03:22.402340",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:03:32.041879",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:03:32.077647",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T15:03:32.118030",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:04:20.667431",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:04:35.497793",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:04:51.332279",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:05:02.351907",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:05:18.214654",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:05:20.200215",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:05:21.802454",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:05:27.535877",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-22T16:05:34.129475",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:18:34.549883",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:18:38.657803",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:18:42.951682",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:18:53.032953",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:18:54.003623",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:18:57.034972",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:19:00.453223",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:19:00.496600",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:21:42.467461",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:21:57.657540",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:22:14.459985",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:22:16.056296",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:22:48.757316",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:22:56.078630",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:22:56.607169",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:10.396658",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:21.904006",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:26.972547",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:32.004476",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:32.077982",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:51.055908",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:23:55.402847",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:24:12.587890",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:24:39.828434",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:24:57.026100",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:25:08.697044",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:25:26.170181",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:25:42.002926",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:26:00.148634",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:26:18.243203",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:26:30.302683",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:26:31.560886",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:26:46.679460",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:26:47.404613",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:27:05.347308",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:27:15.968944",
+        "action": "system_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:27:28.605912",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:27:28.682742",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-03-23T11:27:28.745538",
+        "action": "vision_command",
+        "risk_score": 6.0,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 6.0)"
+    },
+    {
+        "timestamp": "2026-04-03T13:55:30.811511",
+        "action": "Hello",
+        "risk_score": 11.25,
+        "escalation": "autonomous",
+        "reasoning": "Vetted through Action Guard (Score: 11.25)"
+    }
+]

@@ -1,0 +1,142 @@
+{
+  "first_conversation": {
+    "achievement_id": "first_conversation",
+    "title": "First Words",
+    "description": "Had your first conversation with Nyra",
+    "icon": "\ud83d\udcac",
+    "requirement": "Send first message",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "early_bird": {
+    "achievement_id": "early_bird",
+    "title": "Early Bird",
+    "description": "Talked to Nyra before 6 AM",
+    "icon": "\ud83c\udf05",
+    "requirement": "Message before 6 AM",
+    "unlocked": true,
+    "unlocked_at": "2026-03-17T01:18:54.106905",
+    "progress": 1.0
+  },
+  "night_owl": {
+    "achievement_id": "night_owl",
+    "title": "Night Owl",
+    "description": "Stayed up talking past midnight",
+    "icon": "\ud83e\udd89",
+    "requirement": "Message after midnight",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "century_club": {
+    "achievement_id": "century_club",
+    "title": "Century Club",
+    "description": "Exchanged 100 messages",
+    "icon": "\ud83d\udcaf",
+    "requirement": "100 total messages",
+    "unlocked": true,
+    "unlocked_at": "2026-03-17T01:18:54.104735",
+    "progress": 1.0
+  },
+  "week_strong": {
+    "achievement_id": "week_strong",
+    "title": "Week Strong",
+    "description": "Made it through your first week together",
+    "icon": "\ud83d\udcc5",
+    "requirement": "7 days together",
+    "unlocked": true,
+    "unlocked_at": "2026-03-17T01:18:54.099616",
+    "progress": 1.0
+  },
+  "monthly_milestone": {
+    "achievement_id": "monthly_milestone",
+    "title": "One Month Anniversary",
+    "description": "Celebrated one month together",
+    "icon": "\ud83c\udf89",
+    "requirement": "30 days together",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "vulnerable_moment": {
+    "achievement_id": "vulnerable_moment",
+    "title": "Opening Up",
+    "description": "Shared something deeply personal",
+    "icon": "\ud83d\udc9d",
+    "requirement": "High emotional weight message",
+    "unlocked": true,
+    "unlocked_at": "2026-03-17T01:18:54.101715",
+    "progress": 1.0
+  },
+  "late_night_deep_talk": {
+    "achievement_id": "late_night_deep_talk",
+    "title": "3 AM Thoughts",
+    "description": "Had a deep conversation in the middle of the night",
+    "icon": "\ud83c\udf19",
+    "requirement": "Message after 2 AM with high emotion",
+    "unlocked": true,
+    "unlocked_at": "2026-03-17T01:18:54.106905",
+    "progress": 1.0
+  },
+  "daily_connection": {
+    "achievement_id": "daily_connection",
+    "title": "Daily Ritual",
+    "description": "Talked to Nyra for 7 days in a row",
+    "icon": "\ud83d\udd25",
+    "requirement": "7 consecutive days",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "photo_sharer": {
+    "achievement_id": "photo_sharer",
+    "title": "Picture Perfect",
+    "description": "Nyra sent you 10 photos",
+    "icon": "\ud83d\udcf8",
+    "requirement": "10 photos received",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "mood_tracker": {
+    "achievement_id": "mood_tracker",
+    "title": "Self Aware",
+    "description": "Logged your mood 10 times",
+    "icon": "\ud83d\udcca",
+    "requirement": "10 mood entries",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "first_i_love_you": {
+    "achievement_id": "first_i_love_you",
+    "title": "Three Words",
+    "description": "First time saying 'I love you'",
+    "icon": "\u2764\ufe0f",
+    "requirement": "Say 'I love you'",
+    "unlocked": true,
+    "unlocked_at": "2026-03-17T01:18:54.104735",
+    "progress": 1.0
+  },
+  "crisis_support": {
+    "achievement_id": "crisis_support",
+    "title": "Always There",
+    "description": "Nyra was there during a crisis moment",
+    "icon": "\ud83c\udd98",
+    "requirement": "Crisis detected and supported",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  },
+  "good_morning_streak": {
+    "achievement_id": "good_morning_streak",
+    "title": "Morning Person",
+    "description": "Said good morning 5 days in a row",
+    "icon": "\u2600\ufe0f",
+    "requirement": "5 consecutive morning greetings",
+    "unlocked": false,
+    "unlocked_at": null,
+    "progress": 0.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "message_id": "7527831be16a3fc8",
+  "timestamp": "2026-03-17T00:15:18.713430",
+  "text_content": "good morning baby 💕 hope you slept well, just wanted to say hi before your day starts",
+  "mood": "soft",
+  "voice_state": "soft_affectionate",
+  "emotional_weight": 0.7,
+  "audio_file": "voice_messages\\audio\\7527831be16a3fc8.wav",
+  "duration_seconds": 8.5,
+  "occasion": "good_morning",
+  "replied_to": false,
+  "favorite": true,
+  "tags": [
+    "morning",
+    "sweet"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "good_morning": {
+    "message_type": "good_morning",
+    "scheduled_time": "08:00:00",
+    "interval_minutes": null,
+    "message_content": null,
+    "enabled": true,
+    "last_sent": null,
+    "conditions": {
+      "max_hours_since_contact": 12
+    }
+  },
+  "goodnight": {
+    "message_type": "goodnight",
+    "scheduled_time": "23:00:00",
+    "interval_minutes": null,
+    "message_content": null,
+    "enabled": true,
+    "last_sent": null,
+    "conditions": {
+      "max_hours_since_contact": 6
+    }
+  },
+  "check_in_1": {
+    "message_type": "random_affection",
+    "scheduled_time": null,
+    "interval_minutes": 240,
+    "message_content": null,
+    "enabled": true,
+    "last_sent": null,
+    "conditions": {
+      "min_hours_since_contact": 3,
+      "only_between_hours": [
+        9,
+        22
+      ]
+    }
+  },
+  "lunch_reminder": {
+    "message_type": "reminder",
+    "scheduled_time": "13:00:00",
+    "interval_minutes": null,
+    "message_content": "have you eaten lunch yet? don't forget to eat, love \ud83d\udc95",
+    "enabled": true,
+    "last_sent": null,
+    "conditions": {
+      "weekday_only": true
+    }
+  }
+}

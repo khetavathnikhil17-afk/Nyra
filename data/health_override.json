@@ -1,0 +1,12 @@
+{
+  "_instructions": "Edit these values to manually set your health state for Nyra.",
+  "sleep_score": 75,
+  "body_battery": 75,
+  "hrv_status": "balanced",
+  "_hrv_options": [
+    "balanced",
+    "poor",
+    "low",
+    "unbalanced"
+  ]
+}

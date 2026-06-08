@@ -1,0 +1,30 @@
+{
+  "user_name": "Nikhil",
+  "last_updated": "2026-03-17T00:57:18.035068",
+  "photo_ids": [
+    "e167448a07ee4b13",
+    "416760d9d76bbdcb",
+    "b3b9f5310416a036",
+    "f486e5baf074948e",
+    "16f6c8178b6025ca",
+    "e199ab7293d8513a",
+    "2f1a5e050465fb4e"
+  ],
+  "statistics": {
+    "total_photos": 7,
+    "favorites": 1,
+    "with_generated_images": 0,
+    "photo_types": {
+      "mirror_selfie_casual": 4,
+      "in_bed_night": 1,
+      "body_check_direct": 1,
+      "gym_post_workout": 1
+    },
+    "moods": {
+      "soft": 4,
+      "sleepy": 1,
+      "confident": 1,
+      "energized": 1
+    }
+  }
+}
