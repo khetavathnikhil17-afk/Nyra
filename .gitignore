@@ -18,6 +18,7 @@ __pycache__/
 *.log
 nyra.log
 agent.log
+logs/
 
 # IDE
 .vscode/
@@ -36,6 +37,17 @@ Thumbs.db
 
 # Mem0
 .mem0/
+
+# Voice messages (user data)
+voice_messages/
+
+# Data caches
+data/chroma_db/
+data/milestones_data/
+data/mood_journal/
+data/photo_album/
+data/tactical_data/
+data/vision_cache/
 
 # Test files
 test_*.py
