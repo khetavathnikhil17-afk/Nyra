@@ -278,20 +278,6 @@ patch_mem0()
 # ============================================================
 
 
-def score_emotional_weight(text: str) -> float:
-    pos = ["love", "sweet", "happy", "thanks", "glad", "best", "good", "yes"]
-    neg = ["sad", "hate", "ugh", "bad", "no", "stop", "angry", "hurt"]
-    t = text.lower()
-    score = 0.5
-    for p in pos:
-        if p in t:
-            score += 0.1
-    for n in neg:
-        if n in t:
-            score -= 0.1
-    return max(0.0, min(1.0, score))
-
-
 def get_messages_from_chat_context(chat_ctx: Any) -> List[Any]:
     for attr in ["messages", "items", "_messages"]:
         try:
@@ -1418,10 +1404,18 @@ async def entrypoint(ctx: JobContext) -> None:
         )
 
         if os.getenv("NYRA_MODE") == "console":
-            # Use OpenAI Mini for console mode (better quota availability)
-            from livekit.plugins import openai
-            assistant.llm_standard = openai.LLM(model="gpt-4o-mini")
-            logger.info("🎮 Entering Console Interaction Mode (OpenAI Mini Engine)")
+            # Try OpenAI for console mode, fall back to Google Gemini if unavailable
+            if os.getenv("OPENAI_API_KEY"):
+                try:
+                    from livekit.plugins import openai
+                    assistant.llm_standard = openai.LLM(model="gpt-4o-mini")
+                    logger.info("🎮 Console mode: OpenAI Mini Engine")
+                except Exception as e:
+                    logger.warning(f"OpenAI unavailable ({e}), using Google Gemini for console mode")
+                    assistant.llm_standard = assistant.llm
+            else:
+                assistant.llm_standard = assistant.llm
+                logger.info("🎮 Console mode: Google Gemini Engine (no OpenAI key)")
             await start_console_loop(assistant)
             return
 

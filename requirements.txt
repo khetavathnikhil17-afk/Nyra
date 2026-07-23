@@ -159,3 +159,6 @@ pyautogui
 pynput
 elevenlabs
 spotipy
+
+# Optional dependencies (install for full features)
+# pip install -r requirements-optional.txt

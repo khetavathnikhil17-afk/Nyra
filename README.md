@@ -66,11 +66,16 @@ LiveKit Agent Framework
 ### Prerequisites
 
 - Python 3.10+
+- Google AI API key (Gemini) — **Required for all modes**
+
+For **Voice Mode** (full experience):
 - LiveKit Cloud account (or self-hosted server)
-- Google AI API key (Gemini)
 - Mem0 API key (optional, for persistent memory)
 
-### Installation
+For **Console Mode** (text-only, no LiveKit needed):
+- No additional requirements (uses Gemini directly)
+
+### Quick Start — Console Mode (No LiveKit Required)
 
 ```bash
 git clone https://github.com/khetavathnikhil17-afk/Nyra.git
@@ -79,6 +84,34 @@ python -m venv venv
 venv\Scripts\activate        # Windows
 # source venv/bin/activate   # macOS/Linux
 pip install -r requirements.txt
+
+# Create .env with at least your Google API key
+cp .env.example .env
+# Edit .env and add: GOOGLE_API_KEY=your_key_here
+
+# Run in console mode
+python main.py console
+```
+
+### Full Installation (Voice Mode)
+
+```bash
+git clone https://github.com/khetavathnikhil17-afk/Nyra.git
+cd Nyra
+python -m venv venv
+venv\Scripts\activate        # Windows
+# source venv/bin/activate   # macOS/Linux
+pip install -r requirements.txt
+
+# For optional features (ChromaDB, Calendar, Biometrics):
+pip install -r requirements-optional.txt
+
+# Set up environment
+cp .env.example .env
+# Edit .env with your API keys
+
+# Run voice agent
+python main.py
 ```
 
 ### Environment Setup
@@ -89,9 +122,26 @@ Copy the example environment file and fill in your keys:
 cp .env.example .env
 ```
 
+Minimum required for console mode:
+```
+GOOGLE_API_KEY=your_google_api_key
+```
+
+Required for voice mode:
+```
+LIVEKIT_URL=wss://your-livekit-url.livekit.cloud
+LIVEKIT_API_KEY=your_livekit_api_key
+LIVEKIT_API_SECRET=your_livekit_api_secret
+GOOGLE_API_KEY=your_google_api_key
+```
+
 ### Running
 
 ```bash
+# Console mode (text chat, no LiveKit needed)
+python main.py console
+
+# Voice mode (requires LiveKit setup)
 python main.py
 ```
 
