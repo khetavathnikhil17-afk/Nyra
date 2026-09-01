@@ -1,0 +1,206 @@
+/*
+ * portrait.css
+ * Three orbital rings with traveling nodes, subtle float.
+ * Every animation extremely slow and understated.
+ */
+
+.portrait-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.portrait {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+  height: 280px;
+  animation: portraitFloat 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.3) 0%,
+    rgba(56, 189, 248, 0.12) 45%,
+    rgba(56, 189, 248, 0.02) 65%,
+    transparent 80%
+  );
+  pointer-events: none;
+  filter: blur(10px);
+}
+
+.ring1,
+.ring2,
+.ring3 {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ring1 {
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: 0 0 15px rgba(56, 189, 248, 0.12);
+  animation: ringRotate 80s linear infinite;
+}
+
+.ring2 {
+  width: 248px;
+  height: 248px;
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.08);
+  animation: ringRotateReverse 110s linear infinite;
+}
+
+.ring3 {
+  width: 286px;
+  height: 286px;
+  border: 1px solid rgba(56, 189, 248, 0.12);
+  animation: ringRotate 140s linear infinite;
+}
+
+.node {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow:
+    0 0 6px #38bdf8,
+    0 0 12px rgba(56, 189, 248, 0.8);
+}
+
+.ring1 .node:nth-child(1) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -105px;
+  animation: nodeTravel 80s linear infinite;
+}
+.ring1 .node:nth-child(2) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -105px;
+  animation: nodeTravel 80s linear infinite;
+  animation-delay: -40s;
+}
+
+.ring2 .node:nth-child(1) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -124px;
+  animation: nodeTravelReverse 110s linear infinite;
+}
+.ring2 .node:nth-child(2) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -124px;
+  animation: nodeTravelReverse 110s linear infinite;
+  animation-delay: -55s;
+}
+.ring2 .node:nth-child(3) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -124px;
+  animation: nodeTravelReverse 110s linear infinite;
+  animation-delay: -73s;
+}
+
+.ring3 .node:nth-child(1) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -143px;
+  animation: nodeTravel 140s linear infinite;
+}
+.ring3 .node:nth-child(2) {
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 -143px;
+  animation: nodeTravel 140s linear infinite;
+  animation-delay: -70s;
+}
+
+.image {
+  position: relative;
+  z-index: 1;
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  box-shadow:
+    0 0 25px rgba(56, 189, 248, 0.35),
+    inset 0 0 15px rgba(56, 189, 248, 0.2);
+}
+
+@keyframes portraitFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes ringRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ringRotateReverse {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes nodeTravel {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes nodeTravelReverse {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portrait,
+  .ring1,
+  .ring2,
+  .ring3,
+  .node {
+    animation: none;
+  }
+  .portrait {
+    transform: translateY(0);
+  }
+  .node {
+    opacity: 0.3;
+  }
+}

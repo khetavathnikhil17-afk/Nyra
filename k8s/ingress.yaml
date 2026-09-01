@@ -1,0 +1,57 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: nyra
+  namespace: nyra-production
+  labels:
+    app.kubernetes.io/name: nyra
+  annotations:
+     nginx.ingress.kubernetes.io/ssl-redirect: "true"
+     nginx.ingress.kubernetes.io/proxy-body-size: "10m"
+     nginx.ingress.kubernetes.io/proxy-read-timeout: "120"
+     nginx.ingress.kubernetes.io/proxy-send-timeout: "120"
+     nginx.ingress.kubernetes.io/server-snippet: |
+       more_set_headers "X-Content-Type-Options: nosniff";
+       more_set_headers "X-Frame-Options: SAMEORIGIN";
+       more_set_headers "X-XSS-Protection: 1; mode=block";
+       more_set_headers "Referrer-Policy: strict-origin-when-cross-origin";
+       more_set_headers "Permissions-Policy: camera=(), microphone=(), geolocation=()";
+       more_set_headers "Cross-Origin-Opener-Policy: same-origin";
+       more_set_headers "Cross-Origin-Resource-Policy: same-origin";
+     nginx.ingress.kubernetes.io/configuration-snippet: |
+       more_set_headers "Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' wss:; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self'";
+       more_set_headers "Strict-Transport-Security: max-age=31536000; includeSubDomains; preload";
+     nginx.ingress.kubernetes.io/limit-rps: "30"
+     nginx.ingress.kubernetes.io/limit-burst: "60"
+     nginx.ingress.kubernetes.io/limit-rpm: "1800"
+     cert-manager.io/cluster-issuer: letsencrypt-prod
+     nginx.ingress.kubernetes.io/waf: "on"
+     nginx.ingress.kubernetes.io/waf-mode: "on"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - nyra.ai
+        - api.nyra.ai
+      secretName: nyra-tls
+  rules:
+    - host: nyra.ai
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: nyra
+                port:
+                  name: http
+    - host: api.nyra.ai
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: nyra
+                port:
+                  name: http

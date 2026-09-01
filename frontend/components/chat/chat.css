@@ -1,0 +1,161 @@
+/*
+ * chat.css
+ * Chat-specific animations — subtle fades and slides.
+ */
+
+@keyframes messageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes listeningPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.8;
+  }
+}
+
+@keyframes waveformPulse {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes typingDot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  30% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+}
+
+.message-enter {
+  animation: messageFadeIn 350ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.sidebar-enter {
+  animation: slideInLeft 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.panel-enter {
+  animation: slideInRight 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.fade-up {
+  animation: fadeUp 250ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.listening-pulse {
+  animation: listeningPulse 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.waveform-bar {
+  animation: waveformPulse 1.2s ease-in-out infinite;
+}
+
+/* Typing indicator dots */
+.typing-dot {
+  animation: typingDot 1.4s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Streaming text reveal */
+.streaming-text {
+  overflow: hidden;
+  border-right: 2px solid rgba(255, 255, 255, 0.15);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: rgba(255, 255, 255, 0.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-enter,
+  .sidebar-enter,
+  .panel-enter,
+  .fade-up,
+  .listening-pulse,
+  .waveform-bar,
+  .typing-dot,
+  .streaming-text {
+    animation: none;
+  }
+  .streaming-text {
+    border-right: none;
+  }
+}

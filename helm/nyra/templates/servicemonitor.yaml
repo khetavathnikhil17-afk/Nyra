@@ -1,0 +1,50 @@
+{{- if .Values.monitoring.serviceMonitor.enabled }}
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: {{ include "nyra.fullname" . }}
+  labels:
+    {{- include "nyra.labels" . | nindent 4 }}
+spec:
+  selector:
+    matchLabels:
+      {{- include "nyra.selectorLabels" . | nindent 6 }}
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 30s
+{{- end }}
+{{- if .Values.monitoring.prometheusRule.enabled }}
+---
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: {{ include "nyra.fullname" . }}
+  labels:
+    {{- include "nyra.labels" . | nindent 4 }}
+spec:
+  groups:
+    - name: nyra.rules
+      rules:
+        - alert: NyraHighErrorRate
+          expr: rate(http_requests_total{status=~"5.."}[5m]) > 0.05
+          for: 5m
+          labels:
+            severity: critical
+          annotations:
+            summary: "High error rate on Nyra"
+        - alert: NyraHighLatency
+          expr: histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m])) > 2
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: "High latency on Nyra"
+        - alert: NyraPodCrashLooping
+          expr: rate(kube_pod_container_status_restarts_total{namespace="{{ .Release.Namespace }}"}[15m]) > 0
+          for: 15m
+          labels:
+            severity: critical
+          annotations:
+            summary: "Nyra pods crash looping"
+{{- end }}

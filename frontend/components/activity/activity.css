@@ -1,0 +1,72 @@
+/*
+ * activity.css
+ * Activity timeline animations — calm, premium, human.
+ */
+
+@keyframes actFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes actSoftLift {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes actSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes actPulseOnce {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.act-fade-up {
+  animation: actFadeUp 400ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.act-soft-lift {
+  animation: actSoftLift 350ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.act-slide-in {
+  animation: actSlideIn 300ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.act-pulse-once {
+  animation: actPulseOnce 2s ease-in-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .act-fade-up,
+  .act-soft-lift,
+  .act-slide-in,
+  .act-pulse-once {
+    animation: none;
+  }
+}

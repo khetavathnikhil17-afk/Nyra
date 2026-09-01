@@ -1,0 +1,139 @@
+groups:
+  - name: nyra_api_alerts
+    rules:
+      - alert: HighErrorRate
+        expr: sum(rate(nyra_api_requests_total{status_code=~"5.."}[5m])) / sum(rate(nyra_api_requests_total[5m])) > 0.05
+        for: 2m
+        labels:
+          severity: critical
+          team: backend
+        annotations:
+          summary: "High API error rate"
+          description: "Error rate is {{ $value | humanizePercentage }} (threshold: 5%)"
+          runbook: "Check application logs and recent deployments"
+
+      - alert: HighLatency
+        expr: histogram_quantile(0.95, sum(rate(nyra_api_latency_seconds_bucket[5m])) by (le)) > 0.2
+        for: 5m
+        labels:
+          severity: warning
+          team: backend
+        annotations:
+          summary: "High API latency"
+          description: "p95 latency is {{ $value }}s (threshold: 200ms)"
+
+      - alert: LowThroughput
+        expr: sum(rate(nyra_api_requests_total[5m])) < 1
+        for: 10m
+        labels:
+          severity: warning
+          team: backend
+        annotations:
+          summary: "Low API throughput"
+          description: "Request rate is {{ $value }}/s (threshold: 1/s)"
+
+  - name: nyra_llm_alerts
+    rules:
+      - alert: LLMDailyBudgetWarning
+        expr: nyra_llm_daily_cost_usd / nyra_llm_daily_budget_usd > 0.8
+        for: 1m
+        labels:
+          severity: warning
+          team: ai
+        annotations:
+          summary: "LLM daily budget warning"
+          description: "Daily LLM cost at {{ $value | humanizePercentage }} of budget"
+
+      - alert: LLMBudgetExceeded
+        expr: nyra_llm_daily_cost_usd > nyra_llm_daily_budget_usd
+        for: 1m
+        labels:
+          severity: critical
+          team: ai
+        annotations:
+          summary: "LLM budget exceeded"
+          description: "Daily LLM cost ${{ $value }} exceeds budget"
+
+      - alert: LLMHighErrorRate
+        expr: sum(rate(nyra_llm_requests_total{status="error"}[5m])) / sum(rate(nyra_llm_requests_total[5m])) > 0.1
+        for: 5m
+        labels:
+          severity: critical
+          team: ai
+        annotations:
+          summary: "High LLM error rate"
+          description: "LLM error rate is {{ $value | humanizePercentage }}"
+
+      - alert: LLMHighLatency
+        expr: histogram_quantile(0.95, sum(rate(nyra_llm_latency_seconds_bucket[5m])) by (le)) > 5
+        for: 5m
+        labels:
+          severity: warning
+          team: ai
+        annotations:
+          summary: "High LLM latency"
+          description: "p95 LLM latency is {{ $value }}s"
+
+  - name: nyra_database_alerts
+    rules:
+      - alert: DatabaseHighErrorRate
+        expr: sum(rate(nyra_db_query_errors_total[5m])) / sum(rate(nyra_db_queries_total[5m])) > 0.01
+        for: 2m
+        labels:
+          severity: critical
+          team: backend
+        annotations:
+          summary: "High database error rate"
+          description: "DB error rate is {{ $value | humanizePercentage }}"
+
+      - alert: DatabaseSlowQueries
+        expr: sum(rate(nyra_db_slow_queries_total[5m])) / sum(rate(nyra_db_queries_total[5m])) > 0.1
+        for: 5m
+        labels:
+          severity: warning
+          team: backend
+        annotations:
+          summary: "High slow query rate"
+          description: "Slow query rate is {{ $value | humanizePercentage }}"
+
+      - alert: DatabaseHighLatency
+        expr: histogram_quantile(0.95, sum(rate(nyra_db_query_latency_seconds_bucket[5m])) by (le)) > 0.5
+        for: 5m
+        labels:
+          severity: warning
+          team: backend
+        annotations:
+          summary: "High database query latency"
+          description: "p95 DB latency is {{ $value }}s"
+
+  - name: nyra_system_alerts
+    rules:
+      - alert: HighMemoryUsage
+        expr: process_resident_memory_bytes / 1024 / 1024 > 512
+        for: 10m
+        labels:
+          severity: warning
+          team: backend
+        annotations:
+          summary: "High memory usage"
+          description: "Memory usage is {{ $value }}MB"
+
+      - alert: HighCPUUsage
+        expr: rate(process_cpu_seconds_total[5m]) > 0.8
+        for: 10m
+        labels:
+          severity: warning
+          team: backend
+        annotations:
+          summary: "High CPU usage"
+          description: "CPU usage is {{ $value | humanizePercentage }}"
+
+      - alert: ServiceDown
+        expr: up{job="nyra"} == 0
+        for: 1m
+        labels:
+          severity: critical
+          team: backend
+        annotations:
+          summary: "Nyra service is down"
+          description: "Service has been unreachable for over 1 minute"

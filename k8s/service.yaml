@@ -1,0 +1,54 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nyra
+  namespace: nyra-production
+  labels:
+    app.kubernetes.io/name: nyra
+spec:
+  type: ClusterIP
+  ports:
+    - port: 80
+      targetPort: http
+      protocol: TCP
+      name: http
+  selector:
+    app.kubernetes.io/name: nyra
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nyra-postgres
+  namespace: nyra-production
+  labels:
+    app.kubernetes.io/name: nyra
+    app.kubernetes.io/component: postgres
+spec:
+  type: ClusterIP
+  ports:
+    - port: 5432
+      targetPort: 5432
+      protocol: TCP
+      name: postgres
+  selector:
+    app.kubernetes.io/name: nyra
+    app.kubernetes.io/component: postgres
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nyra-redis
+  namespace: nyra-production
+  labels:
+    app.kubernetes.io/name: nyra
+    app.kubernetes.io/component: redis
+spec:
+  type: ClusterIP
+  ports:
+    - port: 6379
+      targetPort: 6379
+      protocol: TCP
+      name: redis
+  selector:
+    app.kubernetes.io/name: nyra
+    app.kubernetes.io/component: redis

@@ -1,0 +1,72 @@
+# =============================================================================
+# Nyra — Database Migration Pipeline
+# =============================================================================
+
+name: DB Migrate
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Target environment"
+        required: true
+        type: choice
+        options:
+          - staging
+          - production
+      migration_action:
+        description: "Migration action"
+        required: true
+        type: choice
+        options:
+          - upgrade
+          - downgrade
+          - history
+      revision:
+        description: "Target revision (head for upgrade, specific rev for downgrade)"
+        required: false
+        default: "head"
+
+jobs:
+  migrate:
+    name: Database Migration
+    runs-on: ubuntu-latest
+    environment: ${{ github.event.inputs.environment }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+
+      - name: Run migration
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          if [ "${{ github.event.inputs.migration_action }}" = "upgrade" ]; then
+            echo "Upgrading database to ${{ github.event.inputs.revision }}"
+            alembic upgrade ${{ github.event.inputs.revision }}
+          elif [ "${{ github.event.inputs.migration_action }}" = "downgrade" ]; then
+            echo "Downgrading database to ${{ github.event.inputs.revision }}"
+            alembic downgrade ${{ github.event.inputs.revision }}
+          elif [ "${{ github.event.inputs.migration_action }}" = "history" ]; then
+            alembic history
+          fi
+
+      - name: Verify migration
+        if: github.event.inputs.migration_action == 'upgrade'
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          alembic heads
+          echo "Migration verified"
+
+      # Auto-rollback on failure
+      - name: Rollback on failure
+        if: failure() && github.event.inputs.migration_action == 'upgrade'
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          echo "Migration failed — rolling back"
+          alembic downgrade -1

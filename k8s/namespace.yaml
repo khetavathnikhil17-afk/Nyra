@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: nyra-production
+  labels:
+    app.kubernetes.io/name: nyra
+    app.kubernetes.io/env: production

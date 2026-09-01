@@ -1,0 +1,177 @@
+# =============================================================================
+# Nyra CD Pipeline — Build, Push, Deploy
+# =============================================================================
+
+name: CD
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "Target environment"
+        required: true
+        default: "staging"
+        type: choice
+        options:
+          - staging
+          - production
+      deploy_strategy:
+        description: "Deployment strategy"
+        required: true
+        default: "canary"
+        type: choice
+        options:
+          - blue-green
+          - canary
+          - rolling
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+  PYTHON_VERSION: "3.12"
+
+jobs:
+  # ───── Build & Push Image ─────
+  build:
+    name: Build & Push Docker Image
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    outputs:
+      image_tag: ${{ steps.meta.outputs.version }}
+      image_digest: ${{ steps.build.outputs.digest }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=sha,prefix=
+            type=raw,value=latest,enable={{is_default_branch}}
+      - id: build
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          target: production
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+          build-args: |
+            PYTHON_VERSION=3.12
+            BUILD_DATE=${{ github.event.head_commit.timestamp }}
+            VCS_REF=${{ github.sha }}
+
+  # ───── Deploy to Staging ─────
+  deploy-staging:
+    name: Deploy to Staging
+    runs-on: ubuntu-latest
+    needs: build
+    if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
+    environment:
+      name: staging
+      url: https://staging.nyra.ai
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/k8s-set-context@v3
+        with:
+          method: kubeconfig
+          kubeconfig: ${{ secrets.KUBE_CONFIG_STAGING }}
+      - name: Deploy to staging
+        run: |
+          kubectl set image deployment/nyra \
+            nyra=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ needs.build.outputs.image_tag }} \
+            -n nyra-staging
+          kubectl rollout status deployment/nyra -n nyra-staging --timeout=300s
+      - name: Run smoke tests
+        run: |
+          for i in 1 2 3 4 5; do
+            STATUS=$(curl -s -o /dev/null -w '%{http_code}' https://staging.nyra.ai/health)
+            if [ "$STATUS" = "200" ]; then echo "Smoke test passed"; exit 0; fi
+            sleep 5
+          done
+          echo "Smoke tests failed"; exit 1
+      - name: Run full validation
+        run: |
+          chmod +x scripts/validate-deployment.sh
+          ./scripts/validate-deployment.sh https://staging.nyra.ai
+
+  # ───── Deploy to Production ─────
+  deploy-production:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+    needs: [build, deploy-staging]
+    if: startsWith(github.ref, 'refs/tags/v')
+    environment:
+      name: production
+      url: https://nyra.ai
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/k8s-set-context@v3
+        with:
+          method: kubeconfig
+          kubeconfig: ${{ secrets.KUBE_CONFIG_PRODUCTION }}
+
+      # ── Blue/Green Deployment ──
+      - name: Deploy (Blue/Green)
+        if: github.event.inputs.deploy_strategy == 'blue-green' || github.event.inputs.deploy_strategy == ''
+        run: |
+          chmod +x scripts/deploy.sh
+          ./scripts/deploy.sh blue-green \
+            --image=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ needs.build.outputs.image_tag }} \
+            --namespace=nyra-production
+
+      # ── Canary Deployment ──
+      - name: Deploy (Canary)
+        if: github.event.inputs.deploy_strategy == 'canary'
+        run: |
+          chmod +x scripts/deploy.sh
+          ./scripts/deploy.sh canary \
+            --image=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ needs.build.outputs.image_tag }} \
+            --namespace=nyra-production \
+            --canary-weight=10
+
+      # ── Rolling Update ──
+      - name: Deploy (Rolling)
+        if: github.event.inputs.deploy_strategy == 'rolling'
+        run: |
+          kubectl set image deployment/nyra \
+            nyra=${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ needs.build.outputs.image_tag }} \
+            -n nyra-production
+          kubectl rollout status deployment/nyra -n nyra-production --timeout=600s
+
+      # ── Verify ──
+      - name: Verify deployment
+        run: |
+          for i in $(seq 1 30); do
+            STATUS=$(curl -s -o /dev/null -w '%{http_code}' https://nyra.ai/health)
+            if [ "$STATUS" = "200" ]; then echo "Production verified"; exit 0; fi
+            sleep 10
+          done
+          echo "Production verification failed"; exit 1
+
+      - name: Run full validation
+        run: |
+          chmod +x scripts/validate-deployment.sh
+          ./scripts/validate-deployment.sh https://nyra.ai
+
+      # ── Auto-Rollback on failure ──
+      - name: Rollback on failure
+        if: failure()
+        run: |
+          echo "Deployment failed — initiating rollback"
+          kubectl rollout undo deployment/nyra -n nyra-production
+          kubectl rollout status deployment/nyra -n nyra-production --timeout=300s

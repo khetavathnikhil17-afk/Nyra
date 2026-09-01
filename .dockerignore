@@ -1,0 +1,63 @@
+# Version control
+.git
+.gitignore
+.github
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment (secrets!)
+.env
+.env.*
+!.env.example
+
+# Database (dev)
+*.db
+*.db-journal
+
+# Uploads
+uploads/
+uploads/temp/
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Docker
+docker-compose*.yml
+Dockerfile*
+
+# Kubernetes / Helm / Terraform (build context exclusions)
+k8s/
+helm/
+terraform/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nyra-config
+  namespace: nyra-production
+  labels:
+    app.kubernetes.io/name: nyra
+data:
+  ENVIRONMENT: "production"
+  APP_NAME: "Nyra"
+  PORT: "8000"
+  LOG_LEVEL: "info"
+  CACHE_TTL: "300"
+  RATE_LIMIT_PER_MINUTE: "60"

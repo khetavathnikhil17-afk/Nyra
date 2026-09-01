@@ -1,0 +1,131 @@
+﻿/*
+ * BackgroundScene.module.css
+ * Minimal night-sky — gradient, vignette, noise, fog, stars, particles.
+ * No scan lines, no grid, no HUD elements.
+ */
+
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  background-color: #060b18;
+}
+
+.gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 45%, #0c1424 0%, transparent 70%),
+    radial-gradient(ellipse 120% 100% at 50% 50%, #0a1020 0%, #060b18 100%);
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 65% at 50% 48%,
+    transparent 0%,
+    rgba(4, 6, 14, 0.4) 60%,
+    rgba(4, 6, 14, 0.85) 100%
+  );
+}
+
+.noise {
+  position: absolute;
+  inset: -50%;
+  width: 200%;
+  height: 200%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  opacity: 0.015;
+  mix-blend-mode: overlay;
+}
+
+.fog {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 35% at 30% 55%, rgba(30, 60, 120, 0.03) 0%, transparent 70%),
+    radial-gradient(ellipse 45% 30% at 70% 50%, rgba(40, 70, 140, 0.02) 0%, transparent 65%);
+  animation: fogDrift 90s ease-in-out infinite alternate;
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+}
+
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(180, 200, 240, 0.4);
+  animation: starTwinkle ease-in-out infinite alternate;
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+}
+
+.particle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(120, 150, 220, 0.3);
+  will-change: transform, opacity;
+  animation: particleDrift linear infinite;
+}
+
+@keyframes fogDrift {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(15px, -8px) scale(1.03);
+  }
+}
+
+@keyframes starTwinkle {
+  0% {
+    opacity: 0.15;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes particleDrift {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  5% {
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-50vh) translateX(8px);
+  }
+  95% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(-5px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fog,
+  .star,
+  .particle {
+    animation: none;
+  }
+  .star {
+    opacity: 0.3;
+  }
+  .particle {
+    opacity: 0.2;
+  }
+}

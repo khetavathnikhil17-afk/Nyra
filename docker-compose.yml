@@ -1,0 +1,46 @@
+version: "3.9"
+
+services:
+  nyra:
+    build: .
+    ports:
+      - "8000:8000"
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:///./nyra.db
+      - CORS_ORIGINS=http://localhost:3000,http://localhost:8000
+    volumes:
+      - ./nyra.db:/app/nyra.db
+      - ./frontend:/app/frontend
+    restart: unless-stopped
+
+  nyra-frontend:
+    build:
+      context: .
+      target: frontend-builder
+    ports:
+      - "3000:3000"
+     environment:
+       - NEXT_PUBLIC_API_URL=http://nyra:8000
+       - LIVEKIT_URL=${LIVEKIT_URL}
+       - LIVEKIT_API_KEY=${LIVEKIT_API_KEY}
+       - LIVEKIT_API_SECRET=${LIVEKIT_API_SECRET}
+    depends_on:
+      - nyra
+    restart: unless-stopped
+
+  nyra-postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: nyra
+      POSTGRES_USER: nyra
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in environment}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    profiles:
+      - postgres
+
+volumes:
+  pgdata:
