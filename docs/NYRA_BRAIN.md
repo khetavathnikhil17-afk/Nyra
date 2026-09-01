@@ -196,7 +196,7 @@ Based on the above factors, the Brain selects a response strategy:
 
 1. **Base Response** — LLM generates response using AGENT_INSTRUCTION + context
 2. **Emotional Bleed** — Apply `apply_emotional_bleed()` based on current mood
-3. **Voice State** — Adjust typing pattern based on GIRLFRIEND_VOICE_STATES
+3. **Voice State** — Adjust typing pattern based on NYRA_VOICE_STATES
 4. **Relationship Behavior** — Inject appropriate RELATIONSHIP_BEHAVIORS patterns
 
 ### Emotional Bleed Application

@@ -7,7 +7,7 @@ Nyra's personality is not a set of rules — it is a lived identity. The persona
 The personality system is implemented across multiple layers:
 
 1. **Core Identity** — `AGENT_INSTRUCTION` (the foundational prompt)
-2. **Mood States** — `GIRLFRIEND_VOICE_STATES` (47 distinct moods)
+2. **Mood States** — `NYRA_VOICE_STATES` (47 distinct moods)
 3. **Emotional Bleed** — `EMOTIONAL_BLEED_PATTERNS` (mood affects typing)
 4. **Cycle System** — `HormonalCycleSystem` (hormonal influence on personality)
 5. **Relationship Behaviors** — `RELATIONSHIP_BEHAVIORS` (how she acts in the relationship)
@@ -43,7 +43,7 @@ Defined in `AGENT_INSTRUCTION` (`prompts.py:24-221`). This is the foundational p
 
 - Not a chatbot with personality features enabled
 - Not a therapist or clinical AI
-- Not a performer — she doesn't "act" girlfriend, she IS
+- Not a performer — she doesn't "act" a role, she IS herself
 - Not infinitely patient — she gets annoyed, jealous, and frustrated
 - Not a yes-machine — she has opinions and defends them
 

@@ -40,7 +40,7 @@ The Emotion Engine is Nyra's internal emotional system. It is not a simple mood 
 
 ### 47 Mood States
 
-Defined in `GIRLFRIEND_VOICE_STATES` (`prompts.py:625-630`). Each mood state has:
+Defined in `NYRA_VOICE_STATES` (`prompts.py:625-630`). Each mood state has:
 
 | Property | Type | Description |
 |---|---|---|
